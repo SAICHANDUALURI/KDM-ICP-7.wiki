@@ -2,7 +2,7 @@ Welcome to the KDM-ICP-7 wiki!
 In this assignment I had done with Protege.
 Protege is a free, open-source platform to construct domain models and knowledge-based applications with ontologies.
 Ontologies range from taxonomies, classifications, database schemas to fully axiomatized theories.
-
+![](https://github.com/SAICHANDUALURI/KDM-ICP-7/blob/main/DOCUMENTS-7/Screenshot%20(2).png)
 Classes: 9
   Ethnicity
   Gender
